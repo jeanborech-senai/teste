@@ -7,5 +7,5 @@ if(peso < 10){
 } else if (peso <= 50) {
     console.log('Classificação: MÉDIO');
 } else {
-    console.log('Classificação: PESADO');
+    console.log('Classificação: PESADO00000');
 }
